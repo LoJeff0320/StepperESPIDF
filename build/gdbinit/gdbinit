@@ -1,0 +1,2 @@
+source /home/jeff/esp/stepperMotor/build/gdbinit/symbols
+source /home/jeff/esp/stepperMotor/build/gdbinit/connect
